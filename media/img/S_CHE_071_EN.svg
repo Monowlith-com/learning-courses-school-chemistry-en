@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Photometric calibration line</title><desc>A = 0.20 c + 0.02; A = 0.47 gives c = 2.25 mmol/L.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Photometric calibration line</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="150" y1="455" x2="860" y2="455" stroke="#49545c" stroke-width="3"/>
+<path d="M 848.9 461.8 L 860 455 L 848.9 448.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="455" x2="150" y2="125" stroke="#49545c" stroke-width="3"/>
+<path d="M 156.8 136.1 L 150 125 L 143.2 136.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="160" y="120" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#20262d">A</text>
+<text x="850" y="505" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">c / (mmol/L)</text>
+<line x1="150" y1="450" x2="150" y2="461" stroke="#49545c" stroke-width="2"/>
+<text x="150" y="485" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">0</text>
+<line x1="365" y1="450" x2="365" y2="461" stroke="#49545c" stroke-width="2"/>
+<text x="365" y="485" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">1</text>
+<line x1="580" y1="450" x2="580" y2="461" stroke="#49545c" stroke-width="2"/>
+<text x="580" y="485" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">2</text>
+<line x1="795" y1="450" x2="795" y2="461" stroke="#49545c" stroke-width="2"/>
+<text x="795" y="485" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">3</text>
+<line x1="144" y1="455" x2="156" y2="455" stroke="#49545c" stroke-width="2"/>
+<text x="135" y="461" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">0.0</text>
+<line x1="144" y1="361.0" x2="156" y2="361.0" stroke="#49545c" stroke-width="2"/>
+<text x="135" y="367.0" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">0.2</text>
+<line x1="144" y1="267.0" x2="156" y2="267.0" stroke="#49545c" stroke-width="2"/>
+<text x="135" y="273.0" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">0.4</text>
+<line x1="144" y1="173.0" x2="156" y2="173.0" stroke="#49545c" stroke-width="2"/>
+<text x="135" y="179.0" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">0.6</text>
+<line x1="150" y1="445.6" x2="795" y2="163.60000000000002" stroke="#497da5" stroke-width="3"/>
+<circle cx="150" cy="445.6" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="365" cy="351.6" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="580" cy="257.6" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="795" cy="163.59999999999997" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<line x1="150" y1="234.10000000000002" x2="633.75" y2="234.10000000000002" stroke="#b45d42" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="633.75" y1="234.10000000000002" x2="633.75" y2="455" stroke="#b45d42" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="633.75" cy="234.10000000000002" r="7" fill="#b45d42" stroke="#183d59" stroke-width="1.8"/>
+<text x="621.75" y="216.10000000000002" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#b45d42">Sample: A = 0.47</text>
+<text x="645.75" y="434" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#b45d42">2.25</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Model data: linear interpolation within calibration range.</text>
+</svg>

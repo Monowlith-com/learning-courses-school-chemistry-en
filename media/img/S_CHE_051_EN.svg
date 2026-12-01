@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Connectivity and configuration</title><desc>Butane and 2-methylpropane; Z and E but-2-ene.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Connectivity and configuration</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="240" y="144" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Constitutional isomers</text>
+<text x="240" y="200" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#20262d">CH₃–CH₂–CH₂–CH₃</text>
+<text x="240" y="242" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Butane</text>
+<text x="240" y="330" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#20262d">CH₃–CH–CH₃</text>
+<line x1="240" y1="341" x2="240" y2="380" stroke="#49545c" stroke-width="2"/>
+<text x="240" y="406" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="400" text-anchor="middle" fill="#20262d">CH₃</text>
+<text x="240" y="458" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">2-methylpropane</text>
+<line x1="480" y1="120" x2="480" y2="510" stroke="#aab6be" stroke-width="2"/>
+<text x="720" y="144" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Stereoisomers</text>
+<text x="675" y="248" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">C</text>
+<text x="765" y="248" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">C</text>
+<line x1="691" y1="235" x2="749" y2="235" stroke="#49545c" stroke-width="2"/>
+<line x1="691" y1="245" x2="749" y2="245" stroke="#49545c" stroke-width="2"/>
+<line x1="662" y1="230" x2="613" y2="185" stroke="#49545c" stroke-width="2"/>
+<text x="580" y="192" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">CH₃</text>
+<line x1="662" y1="250" x2="613" y2="295" stroke="#49545c" stroke-width="2"/>
+<text x="580" y="302" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">H</text>
+<line x1="778" y1="230" x2="827" y2="185" stroke="#49545c" stroke-width="2"/>
+<text x="860" y="192" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">CH₃</text>
+<line x1="778" y1="250" x2="827" y2="295" stroke="#49545c" stroke-width="2"/>
+<text x="860" y="302" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">H</text>
+<text x="720" y="313" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">Z</text>
+<text x="675" y="423" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">C</text>
+<text x="765" y="423" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">C</text>
+<line x1="691" y1="410" x2="749" y2="410" stroke="#49545c" stroke-width="2"/>
+<line x1="691" y1="420" x2="749" y2="420" stroke="#49545c" stroke-width="2"/>
+<line x1="662" y1="405" x2="613" y2="360" stroke="#49545c" stroke-width="2"/>
+<text x="580" y="367" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">CH₃</text>
+<line x1="662" y1="425" x2="613" y2="470" stroke="#49545c" stroke-width="2"/>
+<text x="580" y="477" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">H</text>
+<line x1="778" y1="405" x2="827" y2="360" stroke="#49545c" stroke-width="2"/>
+<text x="860" y="367" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">H</text>
+<line x1="778" y1="425" x2="827" y2="470" stroke="#49545c" stroke-width="2"/>
+<text x="860" y="477" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">CH₃</text>
+<text x="720" y="488" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">E</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Same molecular formula within each comparison pair.</text>
+</svg>

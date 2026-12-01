@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Electron counts in ion formation</title><desc>Sodium with 2,8,1 and sodium ion with 2,8 electrons; chlorine with 2,8,7 and chloride with 2,8,8.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Electron counts in ion formation</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="135" y="148" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">Na</text>
+<circle cx="135" cy="320" r="18" fill="#d6a098" stroke="#843d36" stroke-width="1.8"/>
+<text x="135" y="326" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#20262d">11</text>
+<circle cx="135" cy="320" r="36" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="135.0" cy="284.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="135.0" cy="356.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="135" cy="320" r="66" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="135.0" cy="254.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="181.66904755831214" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="201.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="181.66904755831214" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="135.0" cy="386.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="88.33095244168787" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="69.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="88.33095244168786" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="135" cy="320" r="96" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="135.0" cy="224.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="135" y="460" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">2, 8, 1</text>
+<text x="135" y="489" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#20262d">11 protons</text>
+<text x="365" y="148" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">Na⁺</text>
+<circle cx="365" cy="320" r="18" fill="#d6a098" stroke="#843d36" stroke-width="1.8"/>
+<text x="365" y="326" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#20262d">11</text>
+<circle cx="365" cy="320" r="36" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="365.0" cy="284.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="365.0" cy="356.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="365" cy="320" r="66" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="365.0" cy="254.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="411.6690475583121" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="431.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="411.6690475583121" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="365.0" cy="386.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="318.3309524416879" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="299.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="318.3309524416878" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="365" y="460" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">2, 8</text>
+<text x="365" y="489" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#20262d">11 protons</text>
+<text x="595" y="148" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">Cl</text>
+<circle cx="595" cy="320" r="18" fill="#d6a098" stroke="#843d36" stroke-width="1.8"/>
+<text x="595" y="326" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#20262d">17</text>
+<circle cx="595" cy="320" r="36" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="595.0" cy="284.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="595.0" cy="356.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="595" cy="320" r="66" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="595.0" cy="254.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="641.6690475583122" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="661.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="641.6690475583122" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="595.0" cy="386.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="548.3309524416878" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="529.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="548.3309524416878" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="595" cy="320" r="96" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="595.0" cy="224.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="670.0558223169309" cy="260.1449790215616" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="688.5930795694551" cy="341.3620096598062" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="636.6528389552856" cy="406.4930113186322" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="553.3471610447144" cy="406.4930113186322" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="501.4069204305449" cy="341.3620096598062" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="519.9441776830691" cy="260.1449790215616" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="595" y="460" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">2, 8, 7</text>
+<text x="595" y="489" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#20262d">17 protons</text>
+<text x="825" y="148" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">Cl⁻</text>
+<circle cx="825" cy="320" r="18" fill="#d6a098" stroke="#843d36" stroke-width="1.8"/>
+<text x="825" y="326" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#20262d">17</text>
+<circle cx="825" cy="320" r="36" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="825.0" cy="284.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="825.0" cy="356.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="825" cy="320" r="66" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="825.0" cy="254.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="871.6690475583122" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="891.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="871.6690475583122" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="825.0" cy="386.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="778.3309524416878" cy="366.6690475583121" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="759.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="778.3309524416878" cy="273.3309524416879" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="825" cy="320" r="96" fill="none" stroke="#9da6ad" stroke-width="1.8"/>
+<circle cx="825.0" cy="224.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="892.8822509939085" cy="252.11774900609146" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="921.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="892.8822509939085" cy="387.88225099390854" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="825.0" cy="416.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="757.1177490060915" cy="387.88225099390854" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="729.0" cy="320.0" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="757.1177490060915" cy="252.11774900609146" r="6" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="825" y="460" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">2, 8, 8</text>
+<text x="825" y="489" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#20262d">17 protons</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Shell model: not actual electron trajectories.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Particles during evaporation</title><desc>Two closed model containers each contain twelve water molecules: initially all liquid, later eight liquid and four gaseous.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Particles during evaporation</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="80" y="170" width="325" height="320" rx="6" fill="#fff" stroke="#354a56" stroke-width="3"/>
+<text x="242" y="147" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Initially</text>
+<rect x="82" y="325" width="321" height="163" rx="0" fill="#e4f2fa" stroke="none" stroke-width="2"/>
+<line x1="82" y1="325" x2="403" y2="325" stroke="#79a7c5" stroke-width="2"/>
+<circle cx="132" cy="365" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="204" cy="365" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="276" cy="365" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="348" cy="365" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="132" cy="408" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="204" cy="408" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="276" cy="408" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="348" cy="408" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="132" cy="451" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="204" cy="451" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="276" cy="451" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="348" cy="451" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="242" y="520" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">Total: 12 molecules</text>
+<rect x="555" y="170" width="325" height="320" rx="6" fill="#fff" stroke="#354a56" stroke-width="3"/>
+<text x="717" y="147" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Later</text>
+<rect x="557" y="375" width="321" height="113" rx="0" fill="#e4f2fa" stroke="none" stroke-width="2"/>
+<line x1="557" y1="375" x2="878" y2="375" stroke="#79a7c5" stroke-width="2"/>
+<circle cx="607" cy="415" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="679" cy="415" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="751" cy="415" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="823" cy="415" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="607" cy="458" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="679" cy="458" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="751" cy="458" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="823" cy="458" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="602" cy="215" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="795" cy="245" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="685" cy="290" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="835" cy="335" r="13" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="717" y="520" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">Total: 12 molecules</text>
+<line x1="430" y1="325" x2="530" y2="325" stroke="#49545c" stroke-width="3"/>
+<path d="M 518.9 331.8 L 530 325 L 518.9 318.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Particle count is conserved within the closed container.</text>
+</svg>

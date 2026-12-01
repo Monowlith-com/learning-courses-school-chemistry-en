@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Isotopes: equal proton number</title><desc>Carbon-12 with six protons and six neutrons; carbon-14 with six protons and eight neutrons.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Isotopes: equal proton number</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="265" y="143" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">¹²C</text>
+<circle cx="265" cy="310" r="130" fill="#f6f7f8" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="349.0" cy="310.0" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="337.74613391789285" cy="352.0" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="307.0" cy="382.74613391789285" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="265.0" cy="394.0" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="223.00000000000003" cy="382.74613391789285" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="192.25386608210715" cy="352.0" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="181.0" cy="310.0" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="192.25386608210715" cy="268.0" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="222.99999999999997" cy="237.25386608210718" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="265.0" cy="226.0" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="307.0" cy="237.25386608210715" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="337.74613391789285" cy="267.99999999999994" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<text x="265" y="309" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Z = 6</text>
+<text x="265" y="465" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">6 protons · 6 neutrons</text>
+<text x="695" y="143" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">¹⁴C</text>
+<circle cx="695" cy="310" r="130" fill="#f6f7f8" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="779.0" cy="310.0" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="770.6813849038032" cy="346.4462340858749" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="747.3731433561336" cy="375.6738445273145" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="713.6917584523304" cy="391.89394462327317" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="676.3082415476696" cy="391.89394462327317" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="642.6268566438664" cy="375.6738445273145" r="17" fill="#c76554" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="619.3186150961968" cy="346.4462340858749" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="611.0" cy="310.0" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="619.3186150961968" cy="273.5537659141251" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="642.6268566438664" cy="244.3261554726855" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="676.3082415476696" cy="228.10605537672683" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="713.6917584523303" cy="228.1060553767268" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="747.3731433561336" cy="244.32615547268549" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="770.6813849038032" cy="273.55376591412517" r="17" fill="#8fb8d3" stroke="#49545c" stroke-width="1.8"/>
+<text x="695" y="309" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Z = 6</text>
+<text x="695" y="465" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">6 protons · 8 neutrons</text>
+<circle cx="230" cy="510" r="11" fill="#c76554" stroke="#183d59" stroke-width="1.8"/>
+<text x="250" y="517" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#20262d">Proton</text>
+<circle cx="525" cy="510" r="11" fill="#8fb8d3" stroke="#183d59" stroke-width="1.8"/>
+<text x="545" y="517" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#20262d">Neutron</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Schematic nuclei – not to scale.</text>
+</svg>

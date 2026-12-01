@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Separation of a model mixture</title><desc>Sand, salt water and dissolved salt are separated by physical property differences.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Separation of a model mixture</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="320" y="118" width="320" height="86" rx="8" fill="#fff" stroke="#667078" stroke-width="2"/>
+<text x="480.0" y="155" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">Sand + salt solution</text>
+<line x1="480" y1="204" x2="480" y2="244" stroke="#49545c" stroke-width="3"/>
+<path d="M 473.2 232.9 L 480 244 L 486.8 232.9" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="485" y="233" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">Filtration</text>
+<rect x="320" y="245" width="320" height="78" rx="8" fill="#fff" stroke="#667078" stroke-width="2"/>
+<text x="480.0" y="282" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">Salt solution</text>
+<text x="480.0" y="310" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">Filtrate</text>
+<line x1="480" y1="218" x2="137" y2="218" stroke="#49545c" stroke-width="2"/>
+<line x1="137" y1="218" x2="137" y2="245" stroke="#49545c" stroke-width="3"/>
+<path d="M 130.2 233.9 L 137 245 L 143.8 233.9" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="245" width="182" height="78" rx="8" fill="#fff" stroke="#667078" stroke-width="2"/>
+<text x="137.0" y="282" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">Sand</text>
+<text x="137.0" y="310" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">Residue</text>
+<line x1="480" y1="323" x2="480" y2="371" stroke="#49545c" stroke-width="3"/>
+<path d="M 473.2 359.9 L 480 371 L 486.8 359.9" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="355" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">Distillation</text>
+<line x1="480" y1="371" x2="245" y2="371" stroke="#49545c" stroke-width="2"/>
+<line x1="480" y1="371" x2="715" y2="371" stroke="#49545c" stroke-width="2"/>
+<line x1="245" y1="371" x2="245" y2="408" stroke="#49545c" stroke-width="3"/>
+<path d="M 238.2 396.9 L 245 408 L 251.8 396.9" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="715" y1="371" x2="715" y2="408" stroke="#49545c" stroke-width="3"/>
+<path d="M 708.2 396.9 L 715 408 L 721.8 396.9" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="116" y="408" width="258" height="80" rx="8" fill="#fff" stroke="#667078" stroke-width="2"/>
+<text x="245.0" y="445" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">Water</text>
+<text x="245.0" y="473" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">Distillate</text>
+<rect x="586" y="408" width="258" height="80" rx="8" fill="#fff" stroke="#667078" stroke-width="2"/>
+<text x="715.0" y="445" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">Salt</text>
+<text x="715.0" y="473" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">Residue</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Separation principle – not an experimental procedure.</text>
+</svg>

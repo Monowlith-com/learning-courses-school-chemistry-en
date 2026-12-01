@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Atom balance of an equation</title><desc>Two magnesium atoms and one oxygen molecule formally yield two MgO formula units.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Atom balance of an equation</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="480" y="150" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#20262d">2 Mg + O₂ → 2 MgO</text>
+<circle cx="120" cy="275" r="29" fill="#a6b6c1" stroke="#49545c" stroke-width="1.8"/>
+<text x="120" y="282" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Mg</text>
+<circle cx="220" cy="275" r="29" fill="#a6b6c1" stroke="#49545c" stroke-width="1.8"/>
+<text x="220" y="282" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Mg</text>
+<circle cx="340" cy="255" r="29" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="340" y="262" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<circle cx="340" cy="305" r="29" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="340" y="312" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<circle cx="650" cy="250" r="29" fill="#a6b6c1" stroke="#49545c" stroke-width="1.8"/>
+<text x="650" y="257" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Mg</text>
+<circle cx="704" cy="250" r="29" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="704" y="257" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<circle cx="650" cy="340" r="29" fill="#a6b6c1" stroke="#49545c" stroke-width="1.8"/>
+<text x="650" y="347" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Mg</text>
+<circle cx="704" cy="340" r="29" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="704" y="347" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<line x1="435" y1="285" x2="550" y2="285" stroke="#49545c" stroke-width="3"/>
+<path d="M 538.9 291.8 L 550 285 L 538.9 278.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="430" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Mg: 2 | O: 2</text>
+<text x="680" y="430" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Mg: 2 | O: 2</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Formula units are not isolated MgO molecules.</text>
+</svg>

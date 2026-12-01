@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Dilution without removal</title><desc>1 L at 20 mg/L and 2 L at 10 mg/L each contain 20 mg.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Dilution without removal</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="170" y="165" width="200" height="260" rx="0" fill="#fff" stroke="#526f83" stroke-width="3"/>
+<rect x="172" y="313" width="196" height="110" rx="0" fill="#e0eff7" stroke="none" stroke-width="2"/>
+<circle cx="198" cy="382.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="234" cy="382.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="270" cy="382.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="306" cy="382.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="342" cy="382.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="198" cy="327.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="234" cy="327.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="270" cy="327.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="306" cy="327.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="342" cy="327.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="270" y="145" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Before</text>
+<text x="270" y="460" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">1 L · 20 mg/L</text>
+<text x="270" y="500" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">m = 20 mg</text>
+<rect x="590" y="165" width="200" height="260" rx="0" fill="#fff" stroke="#526f83" stroke-width="3"/>
+<rect x="592" y="203" width="196" height="220" rx="0" fill="#e0eff7" stroke="none" stroke-width="2"/>
+<circle cx="618" cy="355.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="654" cy="355.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="690" cy="355.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="726" cy="355.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="762" cy="355.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="618" cy="245.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="654" cy="245.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="690" cy="245.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="726" cy="245.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="762" cy="245.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="690" y="145" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">After</text>
+<text x="690" y="460" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">2 L · 10 mg/L</text>
+<text x="690" y="500" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">m = 20 mg</text>
+<line x1="380" y1="300" x2="580" y2="300" stroke="#49545c" stroke-width="3"/>
+<path d="M 568.9 306.8 L 580 300 L 568.9 293.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="280" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">Water</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Dots represent equal amounts, not individual particles.</text>
+</svg>

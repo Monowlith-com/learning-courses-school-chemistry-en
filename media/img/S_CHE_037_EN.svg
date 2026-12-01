@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Buffer region and equivalence point</title><desc>Schematic weak-acid titration curve with buffer region and equivalence point above pH 7.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Buffer region and equivalence point</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="130" y1="450" x2="875" y2="450" stroke="#49545c" stroke-width="3"/>
+<path d="M 863.9 456.8 L 875 450 L 863.9 443.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="130" y1="450" x2="130" y2="125" stroke="#49545c" stroke-width="3"/>
+<path d="M 136.8 136.1 L 130 125 L 123.2 136.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="115" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#20262d">pH</text>
+<text x="540" y="507" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">V / V(equivalence)</text>
+<text x="115" y="456" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">0</text>
+<line x1="130" y1="450" x2="835" y2="450" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="115" y="368" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">4</text>
+<line x1="130" y1="362" x2="835" y2="362" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="115" y="302" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">7</text>
+<line x1="130" y1="296" x2="835" y2="296" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="115" y="236" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">10</text>
+<line x1="130" y1="230" x2="835" y2="230" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="115" y="148" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">14</text>
+<line x1="130" y1="142" x2="835" y2="142" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="130.0" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">0</text>
+<text x="305.0" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">0.5</text>
+<text x="480.0" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">1</text>
+<text x="655.0" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">1.5</text>
+<text x="830.0" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">2</text>
+<path d="M 130.0 388.4 L 165.0 365.3 L 217.5 354.96 L 305.0 344.4 L 392.5 333.84 L 445.0 323.5 L 476.5 300.4 L 480.0 258.6 L 483.5 219.0 L 515.0 197.0 L 655.0 183.8 L 830.0 177.2" stroke="#3b789e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="480.0" y1="450" x2="480.0" y2="258.6" stroke="#a34e38" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="480.0" cy="258.6" r="6" fill="#a34e38" stroke="#a34e38" stroke-width="1.8"/>
+<text x="503.0" y="265.6" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#20262d">Equivalence point</text>
+<circle cx="305.0" cy="344.4" r="6" fill="#3b789e" stroke="#3b789e" stroke-width="1.8"/>
+<text x="305.0" y="316.4" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">pH ≈ pKₐ</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Schematic model curve; no measured data.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Galvanic cell – charge transport</title><desc>Electrons flow from the zinc anode to the copper cathode; ions follow the internal path.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Galvanic cell – charge transport</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="90" y="255" width="300" height="225" rx="7" fill="#e4eff5" stroke="#526f83" stroke-width="2"/>
+<rect x="215" y="195" width="50" height="225" rx="0" fill="#a5b3bd" stroke="#526f83" stroke-width="2"/>
+<text x="240" y="295" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Zn</text>
+<text x="155" y="390" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#20262d">Zn²⁺</text>
+<text x="240" y="512" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Anode (−)</text>
+<rect x="570" y="255" width="300" height="225" rx="7" fill="#e4eff5" stroke="#526f83" stroke-width="2"/>
+<rect x="695" y="195" width="50" height="225" rx="0" fill="#a5b3bd" stroke="#526f83" stroke-width="2"/>
+<text x="720" y="295" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Cu</text>
+<text x="635" y="390" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#20262d">Cu²⁺</text>
+<text x="720" y="512" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Cathode (+)</text>
+<path d="M 240 195 V 140 H 720 V 195" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="140" x2="590" y2="140" stroke="#49545c" stroke-width="3"/>
+<path d="M 578.9 146.8 L 590 140 L 578.9 133.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="125" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">e⁻</text>
+<path d="M 350 345 V 235 H 610 V 345" stroke="#648aa2" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="470" y1="235" x2="390" y2="235" stroke="#a34e38" stroke-width="3"/>
+<path d="M 401.1 228.2 L 390 235 L 401.1 241.8" stroke="#a34e38" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="490" y1="235" x2="570" y2="235" stroke="#396f91" stroke-width="3"/>
+<path d="M 558.9 241.8 L 570 235 L 558.9 228.2" stroke="#396f91" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="218" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Anions</text>
+<text x="545" y="218" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Cations</text>
+<text x="480" y="440" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Ion path</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Schematic Daniell model; not a construction guide.</text>
+</svg>

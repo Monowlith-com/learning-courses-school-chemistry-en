@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Concentration over time</title><desc>Simulated concentrations decline from 0.100 to 0.0512 mol/L in 30 s.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Concentration over time</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="165" y1="455" x2="860" y2="455" stroke="#49545c" stroke-width="3"/>
+<path d="M 848.9 461.8 L 860 455 L 848.9 448.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="165" y1="455" x2="165" y2="130" stroke="#49545c" stroke-width="3"/>
+<path d="M 171.8 141.1 L 165 130 L 158.2 141.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="175" y="120" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#20262d">c(A) / (mol/L)</text>
+<text x="810" y="505" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">t / s</text>
+<text x="150" y="461" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#20262d">0.000</text>
+<line x1="165" y1="455" x2="820" y2="455" stroke="#d5dde3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="150" y="389.75" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#20262d">0.025</text>
+<line x1="165" y1="383.75" x2="820" y2="383.75" stroke="#d5dde3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="150" y="318.5" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#20262d">0.050</text>
+<line x1="165" y1="312.5" x2="820" y2="312.5" stroke="#d5dde3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="150" y="247.25" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#20262d">0.075</text>
+<line x1="165" y1="241.25" x2="820" y2="241.25" stroke="#d5dde3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="150" y="176.0" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#20262d">0.100</text>
+<line x1="165" y1="170.0" x2="820" y2="170.0" stroke="#d5dde3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="165" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">0</text>
+<line x1="165" y1="455" x2="165" y2="462" stroke="#49545c" stroke-width="2"/>
+<text x="375" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">10</text>
+<line x1="375" y1="455" x2="375" y2="462" stroke="#49545c" stroke-width="2"/>
+<text x="585" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">20</text>
+<line x1="585" y1="455" x2="585" y2="462" stroke="#49545c" stroke-width="2"/>
+<text x="795" y="480" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">30</text>
+<line x1="795" y1="455" x2="795" y2="462" stroke="#49545c" stroke-width="2"/>
+<path d="M 165 170.0 L 375 227.0 L 585 272.6 L 795 309.08" stroke="#3b789e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="165" cy="170.0" r="7" fill="#3b789e" stroke="#24516f" stroke-width="1.8"/>
+<text x="180" y="156.0" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">0.1000</text>
+<circle cx="375" cy="227.0" r="7" fill="#3b789e" stroke="#24516f" stroke-width="1.8"/>
+<text x="390" y="213.0" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">0.0800</text>
+<circle cx="585" cy="272.6" r="7" fill="#3b789e" stroke="#24516f" stroke-width="1.8"/>
+<text x="600" y="258.6" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">0.0640</text>
+<circle cx="795" cy="309.08" r="7" fill="#3b789e" stroke="#24516f" stroke-width="1.8"/>
+<text x="810" y="295.08" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">0.0512</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Simulated data; connecting segments show average slopes.</text>
+</svg>

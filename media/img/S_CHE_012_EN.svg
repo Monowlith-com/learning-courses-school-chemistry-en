@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Element, compound, mixture</title><desc>Oxygen molecules, water molecules and a mixture of both types.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Element, compound, mixture</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="36" y="165" width="288" height="285" rx="6" fill="#fafafa" stroke="#667078" stroke-width="2"/>
+<text x="180" y="140" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Elemental substance</text>
+<circle cx="94" cy="205" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="122" cy="205" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="238" cy="205" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="266" cy="205" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="94" cy="295" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="122" cy="295" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="238" cy="295" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="266" cy="295" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="94" cy="385" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="122" cy="385" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="238" cy="385" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="266" cy="385" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<text x="180" y="485" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">O₂</text>
+<rect x="336" y="165" width="288" height="285" rx="6" fill="#fafafa" stroke="#667078" stroke-width="2"/>
+<text x="480" y="140" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Compound</text>
+<circle cx="408" cy="205" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="386" cy="224" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="430" cy="224" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="552" cy="205" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="530" cy="224" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="574" cy="224" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="408" cy="295" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="386" cy="314" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="430" cy="314" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="552" cy="295" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="530" cy="314" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="574" cy="314" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="408" cy="385" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="386" cy="404" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="430" cy="404" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="552" cy="385" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="530" cy="404" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="574" cy="404" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<text x="480" y="485" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">H₂O</text>
+<rect x="636" y="165" width="288" height="285" rx="6" fill="#fafafa" stroke="#667078" stroke-width="2"/>
+<text x="780" y="140" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Mixture</text>
+<circle cx="694" cy="205" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="722" cy="205" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="852" cy="205" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="830" cy="224" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="874" cy="224" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="694" cy="295" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="722" cy="295" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="852" cy="295" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="830" cy="314" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="874" cy="314" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="694" cy="385" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="722" cy="385" r="17" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="852" cy="385" r="20" fill="#c76554" stroke="#843d36" stroke-width="1.8"/>
+<circle cx="830" cy="404" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<circle cx="874" cy="404" r="12" fill="#d8e0e6" stroke="#87959f" stroke-width="1.8"/>
+<text x="780" y="485" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">O₂ + H₂O</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Distinguish particle types and composition.</text>
+</svg>

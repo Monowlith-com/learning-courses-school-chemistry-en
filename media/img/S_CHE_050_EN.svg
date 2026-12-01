@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Three hydrocarbon classes</title><desc>Ethane, ethene and ethyne with general formulas for acyclic compounds.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Three hydrocarbon classes</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="48" y="190" width="270" height="245" rx="9" fill="#eff4f7" stroke="#82939f" stroke-width="2"/>
+<text x="183.0" y="228" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Alkane</text>
+<text x="183.0" y="278" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">CH₃–CH₃</text>
+<text x="183.0" y="322" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">CₙH₂ₙ₊₂</text>
+<text x="183.0" y="366" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Single bond</text>
+<rect x="345" y="190" width="270" height="245" rx="9" fill="#eff4f7" stroke="#82939f" stroke-width="2"/>
+<text x="480.0" y="228" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Alkene</text>
+<text x="480.0" y="278" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">CH₂=CH₂</text>
+<text x="480.0" y="322" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">CₙH₂ₙ</text>
+<text x="480.0" y="366" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">One double bond</text>
+<rect x="642" y="190" width="270" height="245" rx="9" fill="#eff4f7" stroke="#82939f" stroke-width="2"/>
+<text x="777.0" y="228" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Alkyne</text>
+<text x="777.0" y="278" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">HC≡CH</text>
+<text x="777.0" y="322" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">CₙH₂ₙ₋₂</text>
+<text x="777.0" y="366" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">One triple bond</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Formulas apply to acyclic members with the stated bond type.</text>
+</svg>

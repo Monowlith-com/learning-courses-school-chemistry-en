@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Precision and trueness</title><desc>Three measurements 9.8, 10.0 and 10.2 mg/L; reference 11.0 mg/L.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Precision and trueness</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="125" y1="365" x2="875" y2="365" stroke="#49545c" stroke-width="3"/>
+<path d="M 863.9 371.8 L 875 365 L 863.9 358.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875" y="401" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#20262d">c / (mg/L)</text>
+<line x1="125.0" y1="357" x2="125.0" y2="373" stroke="#49545c" stroke-width="2"/>
+<text x="125.0" y="401" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">9.5</text>
+<line x1="335.0" y1="357" x2="335.0" y2="373" stroke="#49545c" stroke-width="2"/>
+<text x="335.0" y="401" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">10.0</text>
+<line x1="545.0" y1="357" x2="545.0" y2="373" stroke="#49545c" stroke-width="2"/>
+<text x="545.0" y="401" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">10.5</text>
+<line x1="755.0" y1="357" x2="755.0" y2="373" stroke="#49545c" stroke-width="2"/>
+<text x="755.0" y="401" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">11.0</text>
+<circle cx="251.00000000000028" cy="300" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="251.00000000000028" y="270" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">9.8</text>
+<circle cx="335.0" cy="300" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="335.0" y="270" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">10.0</text>
+<circle cx="418.9999999999997" cy="300" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="418.9999999999997" y="270" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">10.2</text>
+<line x1="755.0" y1="175" x2="755.0" y2="355" stroke="#b45d42" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="755.0" y="155" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#20262d">Reference</text>
+<line x1="335.0" y1="205" x2="335.0" y2="290" stroke="#526f83" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="335.0" y="190" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Mean</text>
+<line x1="343.0" y1="230" x2="747.0" y2="230" stroke="#49545c" stroke-width="3"/>
+<path d="M 735.9 236.8 L 747.0 230 L 735.9 223.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545.0" y="215" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">1.0 mg/L</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Small dispersion does not exclude systematic deviation.</text>
+</svg>

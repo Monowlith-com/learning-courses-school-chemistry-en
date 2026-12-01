@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Building blocks and bond types</title><desc>Carbohydrates, proteins, fats and nucleic acids with their characteristic building blocks and links.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Building blocks and bond types</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="50" y="192" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#20262d">Carbohydrates</text>
+<rect x="305" y="155" width="335" height="60" rx="8" fill="#eef4f7" stroke="#758b99" stroke-width="2"/>
+<text x="472" y="192" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#20262d">Sugars</text>
+<text x="785" y="192" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Glycosidic</text>
+<text x="50" y="287" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#20262d">Proteins</text>
+<rect x="305" y="250" width="335" height="60" rx="8" fill="#eef4f7" stroke="#758b99" stroke-width="2"/>
+<text x="472" y="287" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#20262d">Amino acids</text>
+<text x="785" y="287" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Peptide bond</text>
+<text x="50" y="382" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#20262d">Fats</text>
+<rect x="305" y="345" width="335" height="60" rx="8" fill="#eef4f7" stroke="#758b99" stroke-width="2"/>
+<text x="472" y="382" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#20262d">Glycerol + fatty acids</text>
+<text x="785" y="382" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Ester bond</text>
+<text x="50" y="477" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#20262d">Nucleic acids</text>
+<rect x="305" y="440" width="335" height="60" rx="8" fill="#eef4f7" stroke="#758b99" stroke-width="2"/>
+<text x="472" y="477" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#20262d">Nucleotides</text>
+<text x="785" y="477" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Phosphodiester</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Fats are not chain polymers.</text>
+</svg>

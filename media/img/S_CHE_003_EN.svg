@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Variation and systematic bias</title><desc>Measurements 4.9, 4.9 and 5.0 grams, reference 5.5 grams.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Variation and systematic bias</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="140" y1="320" x2="820" y2="320" stroke="#49545c" stroke-width="3"/>
+<line x1="140.0" y1="312" x2="140.0" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="140.0" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">4.5</text>
+<line x1="196.66666666666646" y1="312" x2="196.66666666666646" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="196.66666666666646" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">4.6</text>
+<line x1="253.33333333333343" y1="312" x2="253.33333333333343" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="253.33333333333343" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">4.7</text>
+<line x1="309.9999999999999" y1="312" x2="309.9999999999999" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="309.9999999999999" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">4.8</text>
+<line x1="366.66666666666686" y1="312" x2="366.66666666666686" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="366.66666666666686" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">4.9</text>
+<line x1="423.33333333333337" y1="312" x2="423.33333333333337" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="423.33333333333337" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.0</text>
+<line x1="479.99999999999983" y1="312" x2="479.99999999999983" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="479.99999999999983" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.1</text>
+<line x1="536.6666666666667" y1="312" x2="536.6666666666667" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="536.6666666666667" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.2</text>
+<line x1="593.3333333333333" y1="312" x2="593.3333333333333" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="593.3333333333333" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.3</text>
+<line x1="650.0000000000002" y1="312" x2="650.0000000000002" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="650.0000000000002" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.4</text>
+<line x1="706.6666666666667" y1="312" x2="706.6666666666667" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="706.6666666666667" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.5</text>
+<line x1="763.3333333333331" y1="312" x2="763.3333333333331" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="763.3333333333331" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.6</text>
+<line x1="820.0000000000001" y1="312" x2="820.0000000000001" y2="328" stroke="#49545c" stroke-width="2"/>
+<text x="820.0000000000001" y="362" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#20262d">5.7</text>
+<text x="855" y="362" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">g</text>
+<circle cx="366.66666666666686" cy="298" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="366.66666666666686" cy="263" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="423.33333333333337" cy="228" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<line x1="706.6666666666667" y1="170" x2="706.6666666666667" y2="320" stroke="#aa4b3c" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="706.6666666666667" y="151" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#aa4b3c">Reference</text>
+<text x="290" y="180" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Three measurements</text>
+<line x1="310" y1="204" x2="366.66666666666686" y2="245" stroke="#497da5" stroke-width="3"/>
+<path d="M 353.7 244.0 L 366.66666666666686 245 L 361.7 233.0" stroke="#497da5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="385.36666666666656" y1="415" x2="706.6666666666667" y2="415" stroke="#aa4b3c" stroke-width="3"/>
+<path d="M 695.6 421.8 L 706.6666666666667 415 L 695.6 408.2" stroke="#aa4b3c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="546.0166666666667" y="448" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">Departure from reference</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Small variation does not rule out systematic error.</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>pH as a logarithmic scale</title><desc>Typical pH range 0–14 at 25 °C; pH 3 has one hundred times the hydronium activity of pH 5.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">pH as a logarithmic scale</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="75.0" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="132.8" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="190.6" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="248.39999999999998" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="306.2" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="364.0" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="421.79999999999995" y="235" width="57.8" height="80" rx="0" fill="#e2a28e" stroke="white" stroke-width="1"/>
+<rect x="479.59999999999997" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<rect x="537.4" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<rect x="595.1999999999999" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<rect x="653.0" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<rect x="710.8" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<rect x="768.5999999999999" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<rect x="826.4" y="235" width="57.8" height="80" rx="0" fill="#a9c4db" stroke="white" stroke-width="1"/>
+<line x1="75.0" y1="315" x2="75.0" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="75.0" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">0</text>
+<line x1="132.8" y1="315" x2="132.8" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="132.8" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">1</text>
+<line x1="190.6" y1="315" x2="190.6" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="190.6" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">2</text>
+<line x1="248.39999999999998" y1="315" x2="248.39999999999998" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="248.39999999999998" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">3</text>
+<line x1="306.2" y1="315" x2="306.2" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="306.2" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">4</text>
+<line x1="364.0" y1="315" x2="364.0" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="364.0" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">5</text>
+<line x1="421.79999999999995" y1="315" x2="421.79999999999995" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="421.79999999999995" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">6</text>
+<line x1="479.59999999999997" y1="315" x2="479.59999999999997" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="479.59999999999997" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">7</text>
+<line x1="537.4" y1="315" x2="537.4" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="537.4" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">8</text>
+<line x1="595.1999999999999" y1="315" x2="595.1999999999999" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="595.1999999999999" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">9</text>
+<line x1="653.0" y1="315" x2="653.0" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="653.0" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">10</text>
+<line x1="710.8" y1="315" x2="710.8" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="710.8" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">11</text>
+<line x1="768.5999999999999" y1="315" x2="768.5999999999999" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="768.5999999999999" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">12</text>
+<line x1="826.4" y1="315" x2="826.4" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="826.4" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">13</text>
+<line x1="884.1999999999999" y1="315" x2="884.1999999999999" y2="325" stroke="#49545c" stroke-width="2"/>
+<text x="884.1999999999999" y="353" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">14</text>
+<line x1="479.59999999999997" y1="212" x2="479.59999999999997" y2="315" stroke="#49545c" stroke-width="3"/>
+<text x="479.59999999999997" y="195" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">neutral</text>
+<text x="230" y="206" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">acidic</text>
+<text x="730" y="206" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">alkaline</text>
+<line x1="364.0" y1="410" x2="248.39999999999998" y2="410" stroke="#a34e38" stroke-width="4"/>
+<path d="M 259.5 403.2 L 248.39999999999998 410 L 259.5 416.8" stroke="#a34e38" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="306.2" y="447" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">×100</text>
+<text x="480" y="495" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Hydronium activity increases towards the left.</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Typical range for aqueous solutions; neutral point at 25 °C.</text>
+</svg>

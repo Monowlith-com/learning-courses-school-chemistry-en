@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Concentration and initial rate</title><desc>At 0.10 and 0.20 mol/L model rates are 0.002 and 0.004 mol/(L·s).</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Concentration and initial rate</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="160" y1="445" x2="850" y2="445" stroke="#49545c" stroke-width="3"/>
+<path d="M 838.9 451.8 L 850 445 L 838.9 438.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="160" y1="445" x2="160" y2="150" stroke="#49545c" stroke-width="3"/>
+<path d="M 166.8 161.1 L 160 150 L 153.2 161.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="130" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#20262d">Rate / (mol/(L·s))</text>
+<text x="505" y="505" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">c(A) / (mol/L)</text>
+<rect x="300" y="325.0" width="130" height="120.0" rx="0" fill="#9bbdce" stroke="#526f83" stroke-width="2"/>
+<text x="365" y="315.0" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">0.002</text>
+<text x="365" y="475" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0.10</text>
+<rect x="600" y="205.0" width="130" height="240.0" rx="0" fill="#9bbdce" stroke="#526f83" stroke-width="2"/>
+<text x="665" y="195.0" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">0.004</text>
+<text x="665" y="475" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0.20</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Two simulated data points, not proof of a general law.</text>
+</svg>

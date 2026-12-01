@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Equal volume, different density</title><desc>Two equal-volume samples, A with 27 g and B with 79 g; densities 2.7 and 7.9 g per cubic centimetre.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Equal volume, different density</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="270" y="128" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Sample A</text>
+<rect x="190" y="180" width="160" height="160" rx="0" fill="#9bb7c9" stroke="#667078" stroke-width="2"/>
+<path d="M 190 180 l 40 -35 h 160 l -40 35 M 350 180 l 40 -35 v 160 l -40 35" stroke="#49545c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="270" y="375" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">10 cm³</text>
+<text x="270" y="415" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">27 g</text>
+<text x="270" y="470" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">ρ = 2.7 g/cm³</text>
+<text x="690" y="128" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Sample B</text>
+<rect x="610" y="180" width="160" height="160" rx="0" fill="#7c858b" stroke="#667078" stroke-width="2"/>
+<path d="M 610 180 l 40 -35 h 160 l -40 35 M 770 180 l 40 -35 v 160 l -40 35" stroke="#49545c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="690" y="375" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">10 cm³</text>
+<text x="690" y="415" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">79 g</text>
+<text x="690" y="470" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">ρ = 7.9 g/cm³</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Density = mass / volume; example values, not conclusive identification.</text>
+</svg>

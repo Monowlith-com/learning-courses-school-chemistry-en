@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Dilution at constant solute mass</title><desc>5 grams of solute in 250 and 500 millilitres of finished solution; concentration halves.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Dilution at constant solute mass</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="110" y="150" width="250" height="300" rx="4" fill="#fff" stroke="#354a56" stroke-width="3"/>
+<rect x="112" y="312.5" width="246" height="135.5" rx="0" fill="#e4f2fa" stroke="none" stroke-width="2"/>
+<line x1="113" y1="312.5" x2="357" y2="312.5" stroke="#79a7c5" stroke-width="2"/>
+<circle cx="150" cy="346.3333333333333" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="192" cy="358.3333333333333" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="234" cy="370.3333333333333" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="276" cy="346.3333333333333" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="318" cy="358.3333333333333" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="150" cy="392.1666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="192" cy="404.1666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="234" cy="416.1666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="276" cy="392.1666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="318" cy="404.1666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="235" y="130" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">250 mL</text>
+<text x="235" y="483" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">5 g solute</text>
+<text x="235" y="513" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">20 g/L</text>
+<rect x="600" y="150" width="250" height="300" rx="4" fill="#fff" stroke="#354a56" stroke-width="3"/>
+<rect x="602" y="175.0" width="246" height="273.0" rx="0" fill="#e4f2fa" stroke="none" stroke-width="2"/>
+<line x1="603" y1="175.0" x2="847" y2="175.0" stroke="#79a7c5" stroke-width="2"/>
+<circle cx="640" cy="254.66666666666669" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="682" cy="266.6666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="724" cy="278.6666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="766" cy="254.66666666666669" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="808" cy="266.6666666666667" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="640" cy="346.33333333333337" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="682" cy="358.33333333333337" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="724" cy="370.33333333333337" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="766" cy="346.33333333333337" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="808" cy="358.33333333333337" r="10" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="725" y="130" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">500 mL</text>
+<text x="725" y="483" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">5 g solute</text>
+<text x="725" y="513" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">10 g/L</text>
+<line x1="395" y1="285" x2="565" y2="285" stroke="#49545c" stroke-width="3"/>
+<path d="M 553.9 291.8 L 565 285 L 553.9 278.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="254" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#20262d">Dilution</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Same mass, double solution volume, half the concentration.</text>
+</svg>

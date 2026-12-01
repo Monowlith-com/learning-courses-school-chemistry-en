@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Heating curve: melting ice</title><desc>Idealised curve from minus 10 to 0 degrees, plateau during melting, then rising water temperature.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Heating curve: melting ice</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="145" y1="470" x2="870" y2="470" stroke="#49545c" stroke-width="3"/>
+<line x1="145" y1="470" x2="145" y2="135" stroke="#49545c" stroke-width="3"/>
+<text x="144" y="125" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Temperature (°C)</text>
+<text x="130" y="457" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">-10</text>
+<line x1="145" y1="450" x2="870" y2="450" stroke="#e0e0e0" stroke-width="1"/>
+<text x="130" y="397" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">0</text>
+<line x1="145" y1="390" x2="870" y2="390" stroke="#e0e0e0" stroke-width="1"/>
+<text x="130" y="337" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">10</text>
+<line x1="145" y1="330" x2="870" y2="330" stroke="#e0e0e0" stroke-width="1"/>
+<text x="130" y="277" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">20</text>
+<line x1="145" y1="270" x2="870" y2="270" stroke="#e0e0e0" stroke-width="1"/>
+<text x="130" y="217" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">30</text>
+<line x1="145" y1="210" x2="870" y2="210" stroke="#e0e0e0" stroke-width="1"/>
+<text x="130" y="157" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#20262d">40</text>
+<line x1="145" y1="150" x2="870" y2="150" stroke="#e0e0e0" stroke-width="1"/>
+<path d="M 165 450 L 330 390 H 610 L 850 150" stroke="#3b789e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="425" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#20262d">Ice</text>
+<text x="470" y="370" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#20262d">Melting</text>
+<text x="735" y="235" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#20262d">Water</text>
+<text x="510" y="510" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Energy supplied (qualitative)</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">During idealised melting, energy is absorbed at 0 °C.</text>
+</svg>

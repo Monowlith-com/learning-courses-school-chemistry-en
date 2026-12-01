@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Energy profile of an endothermic reaction</title><desc>Reactants 20, peak 85, products 50 kJ/mol.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Energy profile of an endothermic reaction</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="145" y1="455" x2="850" y2="455" stroke="#49545c" stroke-width="3"/>
+<path d="M 838.9 461.8 L 850 455 L 838.9 448.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145" y1="455" x2="145" y2="125" stroke="#49545c" stroke-width="3"/>
+<path d="M 151.8 136.1 L 145 125 L 138.2 136.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="155" y="119" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#20262d">H / (kJ/mol)</text>
+<text x="505" y="500" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Reaction coordinate</text>
+<line x1="137" y1="308.0" x2="153" y2="308.0" stroke="#49545c" stroke-width="2"/>
+<text x="130" y="315.0" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#20262d">20</text>
+<line x1="153" y1="308.0" x2="820" y2="308.0" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="137" y1="241.99999999999997" x2="153" y2="241.99999999999997" stroke="#49545c" stroke-width="2"/>
+<text x="130" y="248.99999999999997" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#20262d">50</text>
+<line x1="153" y1="241.99999999999997" x2="820" y2="241.99999999999997" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="137" y1="165.0" x2="153" y2="165.0" stroke="#49545c" stroke-width="2"/>
+<text x="130" y="172.0" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#20262d">85</text>
+<line x1="153" y1="165.0" x2="820" y2="165.0" stroke="#d7dde1" stroke-width="1" stroke-dasharray="5 5"/>
+<path d="M 175 308.0 C 310 308.0, 360 165.0, 490 165.0 S 665 241.99999999999997, 820 241.99999999999997" stroke="#a34e38" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="225" y="278.0" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">Reactants</text>
+<text x="775" y="203.99999999999997" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">Products</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Schematic values; reaction coordinate is not a time axis.</text>
+</svg>

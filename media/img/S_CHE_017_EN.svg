@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Ionic lattice and dissolved ions</title><desc>Left: an ordered lattice of positive and negative ions; right: separated hydrated ions.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Ionic lattice and dissolved ions</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="243" y="141" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Solid salt</text>
+<rect x="58" y="166" width="370" height="322" rx="5" fill="#f6f9fb" stroke="#87959f" stroke-width="2"/>
+<text x="717" y="141" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Aqueous solution</text>
+<rect x="532" y="166" width="370" height="322" rx="5" fill="#f6f9fb" stroke="#87959f" stroke-width="2"/>
+<circle cx="123" cy="209" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="123" y="217" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="203" cy="209" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="203" y="217" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="283" cy="209" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="283" y="217" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="363" cy="209" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="363" y="217" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="123" cy="281" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="123" y="289" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="203" cy="281" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="203" y="289" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="283" cy="281" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="283" y="289" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="363" cy="281" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="363" y="289" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="123" cy="353" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="123" y="361" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="203" cy="353" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="203" y="361" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="283" cy="353" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="283" y="361" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="363" cy="353" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="363" y="361" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="123" cy="425" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="123" y="433" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="203" cy="425" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="203" y="433" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="283" cy="425" r="23" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="283" y="433" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="363" cy="425" r="23" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="363" y="433" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="590" cy="219" r="39" fill="none" stroke="#84a5bc" stroke-width="1.8"/>
+<circle cx="590" cy="219" r="20" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="590" y="227" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="720" cy="240" r="39" fill="none" stroke="#84a5bc" stroke-width="1.8"/>
+<circle cx="720" cy="240" r="20" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="720" y="248" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="835" cy="205" r="39" fill="none" stroke="#84a5bc" stroke-width="1.8"/>
+<circle cx="835" cy="205" r="20" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="835" y="213" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="620" cy="380" r="39" fill="none" stroke="#84a5bc" stroke-width="1.8"/>
+<circle cx="620" cy="380" r="20" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="620" y="388" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<circle cx="755" cy="417" r="39" fill="none" stroke="#84a5bc" stroke-width="1.8"/>
+<circle cx="755" cy="417" r="20" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="755" y="425" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">+</text>
+<circle cx="850" cy="340" r="39" fill="none" stroke="#84a5bc" stroke-width="1.8"/>
+<circle cx="850" cy="340" r="20" fill="#92bfd7" stroke="#49545c" stroke-width="1.8"/>
+<text x="850" y="348" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">−</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Independent structural fragments; charge transport requires mobile ions.</text>
+</svg>

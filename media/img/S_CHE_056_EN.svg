@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Delocalisation in benzene</title><desc>Two Kekulé resonance contributors and the hexagon representation with a circle.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Delocalisation in benzene</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<path d="M 270.0 300.0 L 220.0 386.6 L 120.0 386.6 L 70.0 300.0 L 120.0 213.4 L 220.0 213.4 Z" stroke="#49545c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="248.0" y1="300.0" x2="209.0" y2="367.5499814951862" stroke="#49545c" stroke-width="3"/>
+<line x1="131.00000000000003" y1="367.5499814951862" x2="92.0" y2="300.0" stroke="#49545c" stroke-width="3"/>
+<line x1="130.99999999999997" y1="232.45001850481378" x2="208.99999999999994" y2="232.45001850481376" stroke="#49545c" stroke-width="3"/>
+<path d="M 580.0 300.0 L 530.0 386.6 L 430.0 386.6 L 380.0 300.0 L 430.0 213.4 L 530.0 213.4 Z" stroke="#49545c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="519.0" y1="367.5499814951862" x2="441.0" y2="367.5499814951862" stroke="#49545c" stroke-width="3"/>
+<line x1="402.0" y1="300.0" x2="440.99999999999994" y2="232.45001850481378" stroke="#49545c" stroke-width="3"/>
+<line x1="518.9999999999999" y1="232.45001850481376" x2="558.0" y2="300.0" stroke="#49545c" stroke-width="3"/>
+<path d="M 890.0 300.0 L 840.0 386.6 L 740.0 386.6 L 690.0 300.0 L 740.0 213.4 L 840.0 213.4 Z" stroke="#49545c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="790" cy="300" r="58" fill="none" stroke="#497da5" stroke-width="1.8"/>
+<line x1="282" y1="300" x2="368" y2="300" stroke="#49545c" stroke-width="3"/>
+<path d="M 356.9 306.8 L 368 300 L 356.9 293.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 295 293 L 282 300 L 295 307" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="325" y="245" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#20262d">Resonance</text>
+<text x="635" y="308" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="400" text-anchor="middle" fill="#20262d">≈</text>
+<text x="325" y="460" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">Resonance contributors</text>
+<text x="790" y="460" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">π system</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Resonance contributors are not molecules alternating in time.</text>
+</svg>

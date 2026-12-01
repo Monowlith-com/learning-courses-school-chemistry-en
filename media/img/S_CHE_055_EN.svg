@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Ester formation as material balance</title><desc>Ethanoic acid and ethanol are in equilibrium with ethyl ethanoate and water.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Ester formation as material balance</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="480" y="168" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" text-anchor="middle" fill="#20262d">CH₃–C(=O)–OH + HO–C₂H₅</text>
+<text x="480" y="210" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Ethanoic acid + ethanol</text>
+<line x1="455" y1="244" x2="455" y2="312" stroke="#49545c" stroke-width="3"/>
+<path d="M 448.2 300.9 L 455 312 L 461.8 300.9" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="505" y1="312" x2="505" y2="244" stroke="#49545c" stroke-width="3"/>
+<path d="M 511.8 255.1 L 505 244 L 498.2 255.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="385" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" text-anchor="middle" fill="#20262d">CH₃–C(=O)–O–C₂H₅ + H₂O</text>
+<text x="480" y="430" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Ethyl ethanoate + water</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Formal reversible reaction balance; not an experimental procedure.</text>
+</svg>

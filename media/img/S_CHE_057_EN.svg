@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Chain structure and crosslinking</title><desc>Three schematic polymer structures with no crosslinks, few crosslinks or many crosslinks.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Chain structure and crosslinking</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="175" y="155" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Thermoplastic</text>
+<path d="M 57 210 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57 277 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57 344 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57 411 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="175" y="480" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">none</text>
+<text x="480" y="155" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Elastomer</text>
+<path d="M 362 210 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 362 277 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 362 344 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 362 411 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="401.5" y1="200" x2="401.5" y2="267" stroke="#b45d42" stroke-width="4"/>
+<line x1="480.5" y1="287" x2="480.5" y2="354" stroke="#b45d42" stroke-width="4"/>
+<line x1="559.5" y1="334" x2="559.5" y2="401" stroke="#b45d42" stroke-width="4"/>
+<text x="480" y="480" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">few</text>
+<text x="785" y="155" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">Thermoset</text>
+<path d="M 667 210 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 667 277 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 667 344 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 667 411 q 38 -20 79 0 t 79 0 t 79 0" stroke="#497da5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="706.5" y1="200" x2="706.5" y2="267" stroke="#b45d42" stroke-width="4"/>
+<line x1="785.5" y1="220" x2="785.5" y2="287" stroke="#b45d42" stroke-width="4"/>
+<line x1="864.5" y1="200" x2="864.5" y2="267" stroke="#b45d42" stroke-width="4"/>
+<line x1="706.5" y1="267" x2="706.5" y2="334" stroke="#b45d42" stroke-width="4"/>
+<line x1="785.5" y1="287" x2="785.5" y2="354" stroke="#b45d42" stroke-width="4"/>
+<line x1="864.5" y1="267" x2="864.5" y2="334" stroke="#b45d42" stroke-width="4"/>
+<line x1="706.5" y1="334" x2="706.5" y2="401" stroke="#b45d42" stroke-width="4"/>
+<line x1="785.5" y1="354" x2="785.5" y2="421" stroke="#b45d42" stroke-width="4"/>
+<line x1="864.5" y1="334" x2="864.5" y2="401" stroke="#b45d42" stroke-width="4"/>
+<text x="785" y="480" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">many</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Red: covalent crosslinks; simplified material models.</text>
+</svg>

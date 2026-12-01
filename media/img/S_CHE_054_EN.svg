@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Hydroxyl and carbonyl groups</title><desc>Structural formulas of ethanol, ethanal and propanone with highlighted functional groups.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Hydroxyl and carbonyl groups</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="55" y="213" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#20262d">Ethanol</text>
+<text x="420" y="213" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="end" fill="#20262d">CH₃–CH₂–</text>
+<rect x="430" y="172" width="195" height="60" rx="8" fill="#fce7db" stroke="#b16d4d" stroke-width="2"/>
+<text x="527" y="213" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">OH</text>
+<text x="640" y="213" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#20262d"></text>
+<text x="55" y="338" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#20262d">Ethanal</text>
+<text x="420" y="338" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="end" fill="#20262d">CH₃–</text>
+<rect x="430" y="297" width="195" height="60" rx="8" fill="#fce7db" stroke="#b16d4d" stroke-width="2"/>
+<text x="527" y="338" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">C(=O)–H</text>
+<text x="640" y="338" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#20262d"></text>
+<text x="55" y="463" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#20262d">Propanone</text>
+<text x="420" y="463" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="end" fill="#20262d">CH₃–</text>
+<rect x="430" y="422" width="195" height="60" rx="8" fill="#fce7db" stroke="#b16d4d" stroke-width="2"/>
+<text x="527" y="463" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">C(=O)</text>
+<text x="640" y="463" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#20262d">–CH₃</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">The coloured highlight identifies the functional group.</text>
+</svg>

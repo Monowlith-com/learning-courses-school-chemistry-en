@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Nitrogen balance of a field</title><desc>120 kg N input, 80 kg N harvest, 40 kg N calculated surplus.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Nitrogen balance of a field</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="340" y="225" width="280" height="140" rx="10" fill="#e5eee1" stroke="#758b69" stroke-width="2"/>
+<text x="480" y="280" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#20262d">Field</text>
+<text x="480" y="325" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">Balance boundary</text>
+<line x1="90" y1="295" x2="330" y2="295" stroke="#497da5" stroke-width="5"/>
+<path d="M 318.9 301.8 L 330 295 L 318.9 288.2" stroke="#497da5" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="250" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Input</text>
+<text x="205" y="278" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">120 kg N</text>
+<line x1="630" y1="295" x2="870" y2="295" stroke="#497da5" stroke-width="5"/>
+<path d="M 858.9 301.8 L 870 295 L 858.9 288.2" stroke="#497da5" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="750" y="250" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Harvest</text>
+<text x="750" y="278" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">80 kg N</text>
+<line x1="480" y1="375" x2="480" y2="445" stroke="#b45d42" stroke-width="4"/>
+<path d="M 473.2 433.9 L 480 445 L 486.8 433.9" stroke="#b45d42" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="480" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">40 kg N</text>
+<text x="480" y="512" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">calculated surplus</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Surplus is not the same as input to water.</text>
+</svg>

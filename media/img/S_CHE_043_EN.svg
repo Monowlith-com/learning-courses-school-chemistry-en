@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Energy conversion chain</title><desc>100 kWh initial energy gives 70, 63 and 31.5 kWh after three stages in the fictional model.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Energy conversion chain</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="100" y="180.0" width="125" height="260.0" rx="0" fill="#8fb5ce" stroke="#526f83" stroke-width="2"/>
+<text x="162" y="165.0" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">100 kWh</text>
+<text x="162" y="475" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Initial</text>
+<rect x="320" y="258.0" width="125" height="182.0" rx="0" fill="#8fb5ce" stroke="#526f83" stroke-width="2"/>
+<text x="382" y="243.0" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">70 kWh</text>
+<text x="382" y="475" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Provision</text>
+<rect x="540" y="276.2" width="125" height="163.8" rx="0" fill="#8fb5ce" stroke="#526f83" stroke-width="2"/>
+<text x="602" y="261.2" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">63 kWh</text>
+<text x="602" y="475" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Transport</text>
+<rect x="760" y="358.1" width="125" height="81.9" rx="0" fill="#8fb5ce" stroke="#526f83" stroke-width="2"/>
+<text x="822" y="343.1" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">31.5 kWh</text>
+<text x="822" y="475" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#20262d">Electricity</text>
+<line x1="70" y1="440" x2="900" y2="440" stroke="#49545c" stroke-width="2"/>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Fictitious efficiencies: 70% × 90% × 50% = 31.5%.</text>
+</svg>

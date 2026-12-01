@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Molecular geometry in the VSEPR model</title><desc>Linear CO₂, trigonal pyramidal NH₃ and bent H₂O with approximate bond angles.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Molecular geometry in the VSEPR model</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="170" y="153" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">CO₂</text>
+<line x1="170" y1="260" x2="74" y2="260" stroke="#49545c" stroke-width="3"/>
+<line x1="170" y1="270" x2="74" y2="270" stroke="#49545c" stroke-width="3"/>
+<circle cx="74" cy="265" r="22" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="74" y="272" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<line x1="170" y1="260" x2="266" y2="260" stroke="#49545c" stroke-width="3"/>
+<line x1="170" y1="270" x2="266" y2="270" stroke="#49545c" stroke-width="3"/>
+<circle cx="266" cy="265" r="22" fill="#d59b8f" stroke="#49545c" stroke-width="1.8"/>
+<text x="266" y="272" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<circle cx="170" cy="265" r="29" fill="#9eb7c6" stroke="#49545c" stroke-width="1.8"/>
+<text x="170" y="273" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">C</text>
+<text x="170" y="425" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">linear</text>
+<text x="170" y="470" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">180°</text>
+<text x="480" y="153" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">NH₃</text>
+<line x1="480" y1="265" x2="404" y2="315" stroke="#49545c" stroke-width="4"/>
+<circle cx="404" cy="315" r="22" fill="#dde6ec" stroke="#49545c" stroke-width="1.8"/>
+<text x="404" y="322" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">H</text>
+<path d="M 480 265 L 470 355 L 490 355 Z" stroke="#49545c" stroke-width="1" fill="#49545c" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="480" cy="355" r="22" fill="#dde6ec" stroke="#49545c" stroke-width="1.8"/>
+<text x="480" y="362" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">H</text>
+<line x1="480" y1="265" x2="556" y2="315" stroke="#49545c" stroke-width="4"/>
+<circle cx="556" cy="315" r="22" fill="#dde6ec" stroke="#49545c" stroke-width="1.8"/>
+<text x="556" y="322" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">H</text>
+<circle cx="480" cy="265" r="29" fill="#9eb7c6" stroke="#49545c" stroke-width="1.8"/>
+<text x="480" y="273" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">N</text>
+<circle cx="473" cy="207" r="5" fill="#49545c" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="487" cy="207" r="5" fill="#49545c" stroke="#49545c" stroke-width="1.8"/>
+<text x="480" y="425" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">trigonal pyramidal</text>
+<text x="480" y="470" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">≈ 107°</text>
+<text x="790" y="153" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">H₂O</text>
+<line x1="790" y1="265" x2="714" y2="323" stroke="#49545c" stroke-width="4"/>
+<circle cx="714" cy="323" r="22" fill="#dde6ec" stroke="#49545c" stroke-width="1.8"/>
+<text x="714" y="330" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">H</text>
+<line x1="790" y1="265" x2="866" y2="323" stroke="#49545c" stroke-width="4"/>
+<circle cx="866" cy="323" r="22" fill="#dde6ec" stroke="#49545c" stroke-width="1.8"/>
+<text x="866" y="330" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#20262d">H</text>
+<circle cx="790" cy="265" r="29" fill="#9eb7c6" stroke="#49545c" stroke-width="1.8"/>
+<text x="790" y="273" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">O</text>
+<circle cx="747" cy="207" r="5" fill="#49545c" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="747" cy="221" r="5" fill="#49545c" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="833" cy="207" r="5" fill="#49545c" stroke="#49545c" stroke-width="1.8"/>
+<circle cx="833" cy="221" r="5" fill="#49545c" stroke="#49545c" stroke-width="1.8"/>
+<text x="790" y="425" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#20262d">bent</text>
+<text x="790" y="470" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#20262d">≈ 104.5°</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Schematic projections; angles are approximate.</text>
+</svg>

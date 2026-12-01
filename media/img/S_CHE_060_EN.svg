@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Hess’s law</title><desc>A is at 0, B at −45 and C at −30 kJ/mol; both paths yield −30 kJ/mol.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Hess’s law</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="100" y1="155" x2="250" y2="155" stroke="#49545c" stroke-width="4"/>
+<text x="175" y="138" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">A: 0</text>
+<line x1="405" y1="425" x2="555" y2="425" stroke="#49545c" stroke-width="4"/>
+<text x="480" y="408" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">B: −45</text>
+<line x1="710" y1="335" x2="860" y2="335" stroke="#49545c" stroke-width="4"/>
+<text x="785" y="318" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">C: −30</text>
+<line x1="250" y1="165" x2="405" y2="414" stroke="#497da5" stroke-width="3"/>
+<path d="M 393.4 408.2 L 405 414 L 404.9 401.0" stroke="#497da5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="285" y="310" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">−45</text>
+<line x1="555" y1="414" x2="710" y2="345" stroke="#497da5" stroke-width="3"/>
+<path d="M 702.6 355.7 L 710 345 L 697.1 343.3" stroke="#497da5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="425" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">+15</text>
+<line x1="255" y1="155" x2="705" y2="325" stroke="#b45d42" stroke-width="4"/>
+<path d="M 692.2 327.4 L 705 325 L 697.0 314.7" stroke="#b45d42" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="515" y="205" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">−30</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Relative enthalpies in kJ/mol; identical initial and final states.</text>
+</svg>

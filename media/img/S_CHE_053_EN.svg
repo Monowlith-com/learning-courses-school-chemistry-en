@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Branching and boiling point</title><desc>Illustrative comparison of pentane at 36 degrees Celsius and 2,2-dimethylpropane at 10 degrees Celsius.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Branching and boiling point</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="250" y="150" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">Pentane</text>
+<line x1="150" y1="245" x2="200" y2="273" stroke="#49545c" stroke-width="3"/>
+<line x1="200" y1="273" x2="250" y2="245" stroke="#49545c" stroke-width="3"/>
+<line x1="250" y1="245" x2="300" y2="273" stroke="#49545c" stroke-width="3"/>
+<line x1="300" y1="273" x2="350" y2="245" stroke="#49545c" stroke-width="3"/>
+<circle cx="150" cy="245" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="200" cy="273" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="250" cy="245" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="300" cy="273" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="350" cy="245" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<rect x="182" y="374.0" width="136" height="126.0" rx="0" fill="#769eb8" stroke="#526f83" stroke-width="2"/>
+<text x="250" y="362.0" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">36 °C</text>
+<text x="710" y="150" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">2,2-dimethylpropane</text>
+<line x1="710" y1="259" x2="635" y2="259" stroke="#49545c" stroke-width="3"/>
+<line x1="710" y1="259" x2="785" y2="259" stroke="#49545c" stroke-width="3"/>
+<line x1="710" y1="259" x2="710" y2="185" stroke="#49545c" stroke-width="3"/>
+<line x1="710" y1="259" x2="710" y2="333" stroke="#49545c" stroke-width="3"/>
+<circle cx="710" cy="259" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="635" cy="259" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="785" cy="259" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="710" cy="185" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<circle cx="710" cy="333" r="17" fill="#a8bfce" stroke="#526f83" stroke-width="1.8"/>
+<rect x="642" y="465.0" width="136" height="35.0" rx="0" fill="#769eb8" stroke="#526f83" stroke-width="2"/>
+<text x="710" y="453.0" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#20262d">10 °C</text>
+<line x1="100" y1="500" x2="860" y2="500" stroke="#49545c" stroke-width="2"/>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Equal pressure; rounded illustrative data, not a universal rule.</text>
+</svg>

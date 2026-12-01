@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Residuals as a model test</title><desc>Residuals increase from 0 through 0.001 and 0.007 to 0.012 mol/L.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Residuals as a model test</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="155" y1="445" x2="860" y2="445" stroke="#49545c" stroke-width="3"/>
+<path d="M 848.9 451.8 L 860 445 L 848.9 438.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155" y1="445" x2="155" y2="130" stroke="#49545c" stroke-width="3"/>
+<path d="M 161.8 141.1 L 155 130 L 148.2 141.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="165" y="118" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#20262d">Residual / (mol/L)</text>
+<text x="850" y="485" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">t / s</text>
+<line x1="200" y1="445" x2="200" y2="445" stroke="#497da5" stroke-width="3"/>
+<circle cx="200" cy="445" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="200" y="429" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0.000</text>
+<text x="200" y="478" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0</text>
+<line x1="395" y1="445" x2="395" y2="422.5" stroke="#497da5" stroke-width="3"/>
+<circle cx="395" cy="422.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="395" y="406.5" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0.001</text>
+<text x="395" y="478" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">10</text>
+<line x1="590" y1="445" x2="590" y2="287.5" stroke="#497da5" stroke-width="3"/>
+<circle cx="590" cy="287.5" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="590" y="271.5" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0.007</text>
+<text x="590" y="478" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">20</text>
+<line x1="785" y1="445" x2="785" y2="175.0" stroke="#497da5" stroke-width="3"/>
+<circle cx="785" cy="175.0" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="785" y="159.0" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0.012</text>
+<text x="785" y="478" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">30</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Simulated data; systematic trend, cause not yet established.</text>
+</svg>

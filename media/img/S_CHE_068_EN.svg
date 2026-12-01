@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Absorbance and transmittance</title><desc>At 450 nm transmittance is 10%, at 600 nm 80%; absorbance 1.00 and 0.097.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Absorbance and transmittance</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<text x="270" y="145" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">450 nm</text>
+<rect x="155" y="205" width="230" height="55" rx="0" fill="#e0e6e9" stroke="#526f83" stroke-width="2"/>
+<rect x="155" y="205" width="23.0" height="55" rx="0" fill="#497da5" stroke="none" stroke-width="2"/>
+<text x="270" y="295" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">Transmittance 10 %</text>
+<text x="270" y="380" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">A = 1.00</text>
+<text x="690" y="145" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">600 nm</text>
+<rect x="575" y="205" width="230" height="55" rx="0" fill="#e0e6e9" stroke="#526f83" stroke-width="2"/>
+<rect x="575" y="205" width="184.0" height="55" rx="0" fill="#497da5" stroke="none" stroke-width="2"/>
+<text x="690" y="295" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">Transmittance 80 %</text>
+<text x="690" y="380" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#20262d">A ≈ 0.097</text>
+<text x="480" y="470" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" text-anchor="middle" fill="#20262d">A = −log₁₀(I/I₀)</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Two simulated measurements, not a complete spectrum.</text>
+</svg>

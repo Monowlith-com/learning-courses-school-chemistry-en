@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Proton transfer</title><desc>HA and water form A⁻ and H₃O⁺; conjugate pairs HA/A⁻ and H₃O⁺/H₂O.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Proton transfer</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="55" y="220" width="160" height="115" rx="12" fill="#e5edf2" stroke="#526f83" stroke-width="2"/>
+<text x="135" y="292" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="middle" fill="#20262d">HA</text>
+<text x="135" y="375" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Acid</text>
+<rect x="275" y="220" width="160" height="115" rx="12" fill="#e5edf2" stroke="#526f83" stroke-width="2"/>
+<text x="355" y="292" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="middle" fill="#20262d">H₂O</text>
+<text x="355" y="375" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Base</text>
+<rect x="525" y="220" width="160" height="115" rx="12" fill="#e5edf2" stroke="#526f83" stroke-width="2"/>
+<text x="605" y="292" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="middle" fill="#20262d">A⁻</text>
+<text x="605" y="375" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">conjugate base</text>
+<rect x="745" y="220" width="160" height="115" rx="12" fill="#e5edf2" stroke="#526f83" stroke-width="2"/>
+<text x="825" y="292" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" text-anchor="middle" fill="#20262d">H₃O⁺</text>
+<text x="825" y="375" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">conjugate acid</text>
+<text x="245" y="285" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#20262d">+</text>
+<text x="715" y="285" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#20262d">+</text>
+<line x1="447" y1="267" x2="513" y2="267" stroke="#49545c" stroke-width="3"/>
+<path d="M 501.9 273.8 L 513 267 L 501.9 260.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="513" y1="291" x2="447" y2="291" stroke="#49545c" stroke-width="3"/>
+<path d="M 458.1 284.2 L 447 291 L 458.1 297.8" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 135 216 Q 245 110 355 216" stroke="#ad583f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="342" y1="202" x2="355" y2="216" stroke="#ad583f" stroke-width="3"/>
+<path d="M 342.5 212.5 L 355 216 L 352.4 203.3" stroke="#ad583f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="245" y="153" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#20262d">H⁺</text>
+<text x="480" y="475" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#20262d">HA / A⁻     |     H₃O⁺ / H₂O</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Conjugate pair members differ by one proton.</text>
+</svg>

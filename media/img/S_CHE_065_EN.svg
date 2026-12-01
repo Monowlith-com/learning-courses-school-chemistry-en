@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Gibbs energy and temperature</title><desc>ΔG decreases linearly from +5 kJ/mol at 250 K to −5 at 350 K; zero at 300 K.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Gibbs energy and temperature</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="145" y1="445" x2="145" y2="130" stroke="#49545c" stroke-width="3"/>
+<path d="M 151.8 141.1 L 145 130 L 138.2 141.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="155" y="115" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#20262d">ΔG / (kJ/mol)</text>
+<line x1="145" y1="285" x2="860" y2="285" stroke="#49545c" stroke-width="3"/>
+<path d="M 848.9 291.8 L 860 285 L 848.9 278.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="270" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#20262d">T / K</text>
+<line x1="230" y1="278" x2="230" y2="292" stroke="#49545c" stroke-width="2"/>
+<text x="230" y="315" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">250</text>
+<line x1="500" y1="278" x2="500" y2="292" stroke="#49545c" stroke-width="2"/>
+<text x="500" y="315" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">300</text>
+<line x1="770" y1="278" x2="770" y2="292" stroke="#49545c" stroke-width="2"/>
+<text x="770" y="315" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">350</text>
+<line x1="137" y1="150" x2="153" y2="150" stroke="#49545c" stroke-width="2"/>
+<text x="130" y="157" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">5</text>
+<line x1="137" y1="285" x2="153" y2="285" stroke="#49545c" stroke-width="2"/>
+<text x="130" y="292" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">0</text>
+<line x1="137" y1="420" x2="153" y2="420" stroke="#49545c" stroke-width="2"/>
+<text x="130" y="427" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#20262d">-5</text>
+<line x1="230" y1="150" x2="770" y2="420" stroke="#497da5" stroke-width="4"/>
+<circle cx="230" cy="150" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="500" cy="285" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<circle cx="770" cy="420" r="7" fill="#497da5" stroke="#183d59" stroke-width="1.8"/>
+<text x="285" y="205" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">ΔG &gt; 0</text>
+<text x="715" y="360" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">ΔG &lt; 0</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Model: ΔH = 30 kJ/mol, ΔS = 0.100 kJ/(mol·K).</text>
+</svg>

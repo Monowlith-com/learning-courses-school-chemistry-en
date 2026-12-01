@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Perturbing an equilibrium</title><desc>Concentration or volume changes Q; temperature can change K; catalyst changes equilibration rate.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Perturbing an equilibrium</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<rect x="65" y="138" width="390" height="84" rx="9" fill="#edf3f7" stroke="#758b99" stroke-width="2"/>
+<rect x="550" y="138" width="345" height="84" rx="9" fill="#edf3f7" stroke="#758b99" stroke-width="2"/>
+<text x="260" y="188" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#20262d">Concentration / volume</text>
+<text x="722" y="188" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">Q changes</text>
+<line x1="460" y1="180" x2="545" y2="180" stroke="#49545c" stroke-width="3"/>
+<path d="M 533.9 186.8 L 545 180 L 533.9 173.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65" y="253" width="390" height="84" rx="9" fill="#edf3f7" stroke="#758b99" stroke-width="2"/>
+<rect x="550" y="253" width="345" height="84" rx="9" fill="#edf3f7" stroke="#758b99" stroke-width="2"/>
+<text x="260" y="303" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#20262d">Temperature</text>
+<text x="722" y="303" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">K can change</text>
+<line x1="460" y1="295" x2="545" y2="295" stroke="#49545c" stroke-width="3"/>
+<path d="M 533.9 301.8 L 545 295 L 533.9 288.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65" y="368" width="390" height="84" rx="9" fill="#edf3f7" stroke="#758b99" stroke-width="2"/>
+<rect x="550" y="368" width="345" height="84" rx="9" fill="#edf3f7" stroke="#758b99" stroke-width="2"/>
+<text x="260" y="418" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#20262d">Catalyst</text>
+<text x="722" y="418" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#20262d">K unchanged</text>
+<line x1="460" y1="410" x2="545" y2="410" stroke="#49545c" stroke-width="3"/>
+<path d="M 533.9 416.8 L 545 410 L 533.9 403.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">Assumption: otherwise comparable conditions.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Microstates in the four-particle model</title><desc>For 0 to 4 particles on the left there are 1, 4, 6, 4 and 1 assignments.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="44" y="65" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#20262d">Microstates in the four-particle model</text>
+<line x1="42" y1="92" x2="918" y2="92" stroke="#b9bec3" stroke-width="2"/>
+<line x1="145" y1="450" x2="850" y2="450" stroke="#49545c" stroke-width="3"/>
+<path d="M 838.9 456.8 L 850 450 L 838.9 443.2" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="145" y1="450" x2="145" y2="135" stroke="#49545c" stroke-width="3"/>
+<path d="M 151.8 146.1 L 145 135 L 138.2 146.1" stroke="#49545c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="120" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#20262d">Number of assignments</text>
+<rect x="195" y="407" width="80" height="43" rx="0" fill="#a4c4d7" stroke="#526f83" stroke-width="2"/>
+<text x="235" y="392" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">1</text>
+<text x="235" y="480" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">0</text>
+<rect x="330" y="278" width="80" height="172" rx="0" fill="#a4c4d7" stroke="#526f83" stroke-width="2"/>
+<text x="370" y="263" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">4</text>
+<text x="370" y="480" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">1</text>
+<rect x="465" y="192" width="80" height="258" rx="0" fill="#a4c4d7" stroke="#526f83" stroke-width="2"/>
+<text x="505" y="177" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">6</text>
+<text x="505" y="480" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">2</text>
+<rect x="600" y="278" width="80" height="172" rx="0" fill="#a4c4d7" stroke="#526f83" stroke-width="2"/>
+<text x="640" y="263" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">4</text>
+<text x="640" y="480" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">3</text>
+<rect x="735" y="407" width="80" height="43" rx="0" fill="#a4c4d7" stroke="#526f83" stroke-width="2"/>
+<text x="775" y="392" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#20262d">1</text>
+<text x="775" y="480" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">4</text>
+<text x="480" y="515" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#20262d">Particles on the left</text>
+<line x1="42" y1="538" x2="918" y2="538" stroke="#b9bec3" stroke-width="1.4"/>
+<text x="480" y="570" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#20262d">16 equally probable assignments of distinguishable particles.</text>
+</svg>
