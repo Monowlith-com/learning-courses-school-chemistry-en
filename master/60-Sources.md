@@ -2,9 +2,9 @@
 document_id: school_chemistry_en:sources
 series_id: school_chemistry_en:_index
 series_part: 82
-document_version: 0.1.2
+document_version: 0.1.3
 created: '2026-11-25'
-updated: '2026-11-30'
+updated: '2026-12-03'
 title: Sources
 author: Stephan Kühn
 document_type: Sources
@@ -87,7 +87,7 @@ Official curricula and standards guide curriculum alignment; OpenStax provides s
 - [David Harvey / Chemistry LibreTexts – Analytical Chemistry 2.1 – Chromatographic and electrophoretic methods](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods) · Kapitel 12 · Last accessed: 2026-11-26 · Used in: [M13-L2](30-M13-L02.md)
 - [David Harvey / Chemistry LibreTexts – Analytical Chemistry 2.1 – UV/Vis and IR spectroscopy](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.03%3A_UV_Vis_and_IR_Spectroscopy) · §10.3 · Last accessed: 2026-11-26 · Used in: [M13-L3](30-M13-L03.md), [M13-L6](30-M13-L06.md)
 - [David Harvey / Chemistry LibreTexts – Analytical Chemistry 2.1 – Statistical analysis of data](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/04%3A_Evaluating_Analytical_Data/4.05%3A_Statistical_Analysis_of_Data) · §4.5 · Last accessed: 2026-11-26 · Used in: [M13-L5](30-M13-L05.md), [M14-L4](30-M14-L04.md)
-- [OpenStax – Chemistry 2e – Acid-base titrations](https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations) · §14.7 · Last accessed: 2026-11-26 · Used in: [M13-L4](30-M13-L04.md), [M14-L5](30-M14-L05.md)
+- [OpenStax – Chemistry 2e – Acid-base titrations](https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations) · §14.7 · Last accessed: 2026-11-26 · Used in: [M13-L4](30-M13-L04.md), [M14-L5](30-M14-L05.md) · Used in: [M7-L5](30-M07-L05.md)
 - [OpenStax – Chemistry 2e – Catalysis](https://openstax.org/books/chemistry-2e/pages/12-7-catalysis) · §12.7 · Last accessed: 2026-11-26 · Used in: [M12-L4](30-M12-L04.md)
 - [David Harvey / Chemistry LibreTexts – Analytical Chemistry 2.1 – Detection limits](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/04%3A_Evaluating_Analytical_Data/4.07%3A_Detection_Limits) · §4.7 · Last accessed: 2026-11-26 · Used in: [M13-L1](30-M13-L01.md)
 - [OpenStax – Biology 2e – Biogeochemical cycles](https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles) · §46.3 · Last accessed: 2026-11-26 · Used in: [M14-L1](30-M14-L01.md)
@@ -101,6 +101,18 @@ Official curricula and standards guide curriculum alignment; OpenStax provides s
 - [KMK – AHR Chemie 2020](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2020/2020_06_18-BildungsstandardsAHR_Chemie.pdf) · Kap. 2.5–2.6, 3 · 2026-11-26 · [M4-L5](30-M04-L05.md), [M4-L6](30-M04-L06.md), [M8-L3](30-M08-L03.md), [M8-L4](30-M08-L04.md), [M8-L5](30-M08-L05.md), [M9-L5](30-M09-L05.md), [M10-L3](30-M10-L03.md), [M10-L4](30-M10-L04.md), [M11-L2](30-M11-L02.md), [M11-L5](30-M11-L05.md), [M13-L4](30-M13-L04.md)
 - [NRW – KLP Chemie 2022](https://www.schulentwicklung.nrw.de/lehrplaene/lehrplan/326/gost_klp_ch_2022_06_07.pdf) · Kap. 2.3.1/2.3.2 · 2026-11-26 · Curriculum guidance
 
+
+
+- [OpenStax – Chemistry 2e – Coordination Chemistry of Transition Metals](https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals) · §19.2 · Last accessed: 2026-11-29 · Used in: [M4-L6](30-M04-L06.md)
+- [OpenStax – Chemistry 2e – Buffers](https://openstax.org/books/chemistry-2e/pages/14-6-buffers) · §14.6, buffer equation and capacity · Last accessed: 2026-11-29 · Used in: [M7-L5](30-M07-L05.md)
+- [OpenStax – Chemistry 2e – Potential, Free Energy, and Equilibrium](https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium) · §17.4, Nernst equation · Last accessed: 2026-11-29 · Used in: [M8-L3](30-M08-L03.md), [M14-L5](30-M14-L05.md)
+- [OpenStax – Chemistry 2e – Precipitation and Dissolution](https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution) · §15.1 · Last accessed: 2026-11-29 · Used in: [M9-L5](30-M09-L05.md)
+- [OpenStax – Organic Chemistry – The SN2 Reaction](https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction) · §11.2 · Last accessed: 2026-11-29 · Used in: [M10-L4](30-M10-L04.md)
+- [OpenStax – Organic Chemistry – Step-Growth Polymers](https://openstax.org/books/organic-chemistry/pages/31-4-step-growth-polymers) · §31.4 · Last accessed: 2026-11-29 · Used in: [M11-L4](30-M11-L04.md)
+- [OpenStax – Chemistry 2e – Amines and Amides](https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides) · §20.4 · Last accessed: 2026-11-29 · Used in: [M11-L5](30-M11-L05.md)
+- [OpenStax – Chemistry 2e – Factors Affecting Reaction Rates](https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates) · §12.2 · Last accessed: 2026-11-29 · Used in: [M14-L3](30-M14-L03.md)
+- [NIST – Hearing on Nanotechnology: From Laboratories to Commercial Products](https://www.nist.gov/speech-testimony/hearing-nanotechnology-laboratories-commercial-products) · Section What is Nanotechnology?, length scale and size-dependent material properties · Last accessed: 2026-11-29 · Used in: [M14-L3](30-M14-L03.md)
+- [NIST – NIST's ‘Nano-Raspberries’ Could Bear Fruit in Fuel Cells](https://www.nist.gov/news-events/news/2015/06/nists-nano-raspberries-could-bear-fruit-fuel-cells) · Paragraphs on surface area, catalysis and agglomeration · Last accessed: 2026-11-29 · Used in: [M14-L3](30-M14-L03.md)
 
 ## Introduction – source mapping {#S1}
 
